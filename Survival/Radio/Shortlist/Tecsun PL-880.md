@@ -1,3 +1,4 @@
+#radio 
 
 ---
 [Amazon](https://www.amazon.pl/Tecsun-PL-880-Odbiornik-wielopasmowy-SSB/dp/B0DNT8FBLL/ref=sr_1_1?dib=eyJ2IjoiMSJ9.j-KBMl23Mg5M_HwX3yXvXxkeBwks24wXJtBHiIS2gHY5GJqXaHIhSJJz7CK8iHsAmwvv83zFT6sKIzOpzzzpBruykcr1auABugAE_mz_B9oW_8hzrfUpc5H4dJkEu0BqybRGzm08xcfybSNOtUpFv2lAbSgisq5evjjkAyWRmyXRJmJ04D_KRlC3RI6iX7bYzAH2jeC6EYek4q_4AKTMLOX2MC6JVodYwT42mweOJN5hc5HnlQmry1sIemkoHY3JHPF-IxAcE03bhJRw4YdbRVBY37qGP3uVgWlN-w6fM48.n-YGL3K9dPGetk0-T7Eu-vKOi_tfuGxl-KMwZTTMx7A&dib_tag=se&keywords=Tecsun+PL880+Portable+Digital+PLL+Dual+Conversion+AM%2FFM+Longwave+Shortwave+Radio+with+SSB+%28Single+Side+Band%29+Reception&linkCode=gg3&qid=1778489172&sr=8-1)  - 1350 pln

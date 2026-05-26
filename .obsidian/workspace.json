@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Survival/Radio/Кадио каналалы в Кракове.md",
-                "mode": "source",
+                "file": "Survival/Radio/Радиодиапазоны/CB Radio.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Кадио каналалы в Кракове"
+              "title": "CB Radio"
             }
           },
           {
@@ -41,16 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
+                "file": "Survival/Radio/Антены/J-антенна.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Very High Frequency (VHF) 2m"
+              "title": "J-антенна"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -212,46 +212,49 @@
       "bases:Create new base": false
     }
   },
-  "active": "df625389f16bce70",
+  "active": "ff87b3d046040644",
   "lastOpenFiles": [
+    "Survival/Radio/Антены/Бомж-Диполь.md",
+    "Survival/Radio/Антены/J-антенна.md",
+    "_storge/Pasted image 20260524020739.png",
+    "Pasted image 20260524020708.png",
+    "_storge/Pasted image 20260524020620.png",
+    "Survival/Radio/Антены/AR-771.md",
+    "Survival/Radio/Антены/Штатная антена Baofeng.md",
+    "Survival/Radio/Baofeng UV-5R/Store chanhel.md",
+    "Survival/Radio/Baofeng UV-5R/Baofeng UV-5R menu.md",
+    "Survival/Radio/Baofeng UV-5R",
+    "Survival/Power/Untitled.md",
+    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
+    "Survival/Radio/Радиодиапазоны/TETRA.md",
+    "Survival/Radio/Радиодиапазоны/Shortwave (SW,  HF) — короткие волны.md",
+    "Survival/Radio/Радиодиапазоны/CB Radio.md",
+    "Survival/Power/18650 vs AA Comparison Table.md",
+    "Survival/Radio/Антены/ABBREE Tactical Foldable Antenna.md",
+    "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
+    "Survival/Radio/Антены",
+    "Survival/Radio/Shortlist/XHDATA D808.md",
+    "Survival/Radio/Shortlist/Tecsun PL-330.md",
+    "Survival/Radio/Shortlist/Tecsun PL-880.md",
+    "Survival/Radio/Радиодиапазоны/AM (MW) — средние волны.md",
+    "Survival/Radio/Радиодиапазоны/FM радио.md",
+    "Survival/Radio/Радиодиапазоны/Радиодиапазоны.md",
+    "Survival/Radio/Portable radio.md",
     "Survival/Radio/Лицензия.md",
     "Survival/Radio/Кадио каналалы в Кракове.md",
-    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
-    "Survival/Radio/Радиодиапазоны/CB Radio.md",
-    "Survival/Radio/Радиодиапазоны/Радиодиапазоны.md",
-    "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
-    "Survival/Radio/Радиодиапазоны/TETRA.md",
-    "Survival/Radio/Shortlist/XHDATA D808.md",
-    "Survival/Radio/Shortlist/Tecsun PL-880.md",
-    "Survival/Radio/Shortlist/Tecsun PL-330.md",
-    "Survival/Radio/Portable radio.md",
-    "Survival/Radio/Радиодиапазоны/FM радио.md",
-    "Survival/Radio/Радиодиапазоны/AM (MW) — средние волны.md",
     "Untitled.base",
-    "Survival/Radio/Радиодиапазоны/Shortwave (SW,  HF) — короткие волны.md",
     "AM / MW — средние волны.md",
     "Survival/Radio/Радиодиапазоны",
     "AM ",
-    "Survival/Power/18650 vs AA Comparison Table.md",
     "Survival/Power",
     "_storge/Pasted image 20260511105433.png",
     "_storge/().md",
     "_storge",
     "_storge/Pasted image 20260511031402.png",
     "XHDATA D-808.md",
-    "Job-Search/Salary table.md",
     "Survival/Radio/Shortlist",
-    "Playwright/Карточки/1. Навигация и управление браузером/1.2.  Контексты и изоляция сессий.md",
     "Survival/Radio",
     "Survival",
-    "Survival.md",
-    "Playwright/Карточки/1. Навигация и управление браузером/1.1.  Архитектура и базовая инициализация.md",
-    "Playwright/Карточки/3. Взаимодействие с элементами/3.6.  Загрузка и скачивание файлов.md",
-    "Playwright/Карточки/3. Взаимодействие с элементами/3.2.  Клики с модификаторами (Ctrl, Shift).md",
-    "Playwright/Карточки/3. Взаимодействие с элементами/3.1. Ввод текста и клики.md",
-    "Playwright/Карточки/2. Поиск элементов (Локаторы)/2.3.  Динамические элементы и XPath.md",
-    "Pasted image 20260505172013.png",
-    "Traiding/Графики",
-    "PhotoStock's"
+    "Pasted image 20260505172013.png"
   ]
 }
