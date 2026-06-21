@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Survival/Radio/Portable radio.md",
+                "file": "Survival/Radio/International Radio.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Portable radio"
+              "title": "International Radio"
             }
           },
           {
@@ -41,16 +41,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Survival/Radio/Антены/J-антенна.md",
+                "file": "Survival/Radio/Радиодиапазоны/HAM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "J-антенна"
+              "title": "HAM"
+            }
+          },
+          {
+            "id": "eca5ba788c9ca4cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ultra High Frequency (UHF) 70cm"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -123,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Playwright.md",
+                "file": "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Playwright"
+              "title": "Backlinks for Ultra High Frequency (UHF) 70cm"
             }
           },
           {
@@ -198,7 +212,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
@@ -212,9 +226,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "ff87b3d046040644",
+  "active": "eca5ba788c9ca4cf",
   "lastOpenFiles": [
+    "Survival/Radio/Радиодиапазоны/TETRA.md",
+    "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
+    "Survival/Radio/Sites about Radio.md",
+    "Survival/Radio/Кадио каналалы в Кракове.md",
+    "Survival/Radio/Portable radio.md",
+    "Survival/Radio/Радиодиапазоны/HAM.md",
+    "Survival/Radio/International Radio.md",
+    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
+    "Survival/Radio/Радиодиапазоны/Shortwave (SW,  HF) — короткие волны.md",
+    "Survival/Radio/Радиодиапазоны/FM радио.md",
+    "Survival/Radio/Радиодиапазоны/GMRS.md",
+    "Survival/Radio/Радиодиапазоны/Радиодиапазоны.md",
+    "PhotoStock's/Stock Photo Platforms.md",
+    "Survival/Radio/Радиодиапазоны/CB Radio.md",
+    "Survival/Radio/Радиодиапазоны/AM (MW) — средние волны.md",
+    "Survival/Power/Походная динамо-машина.md",
+    "Survival/Power/Таблица аккумуляторов.md",
+    "AI learnin/AI prompts/monobank api-docs  for vibe coding.md",
+    "AI learnin/Вайб-код.md",
+    "AI learnin/AI prompts",
+    "AI learnin",
     "Survival/Radio/Антены/Бомж-Диполь.md",
+    "_storge/Pasted image 20260527113941.png",
     "Survival/Radio/Антены/J-антенна.md",
     "_storge/Pasted image 20260524020739.png",
     "Pasted image 20260524020708.png",
@@ -224,37 +260,16 @@
     "Survival/Radio/Baofeng UV-5R/Store chanhel.md",
     "Survival/Radio/Baofeng UV-5R/Baofeng UV-5R menu.md",
     "Survival/Radio/Baofeng UV-5R",
-    "Survival/Power/Untitled.md",
-    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
-    "Survival/Radio/Радиодиапазоны/TETRA.md",
-    "Survival/Radio/Радиодиапазоны/Shortwave (SW,  HF) — короткие волны.md",
-    "Survival/Radio/Радиодиапазоны/CB Radio.md",
     "Survival/Power/18650 vs AA Comparison Table.md",
-    "Survival/Radio/Антены/ABBREE Tactical Foldable Antenna.md",
-    "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
     "Survival/Radio/Антены",
-    "Survival/Radio/Shortlist/XHDATA D808.md",
-    "Survival/Radio/Shortlist/Tecsun PL-330.md",
-    "Survival/Radio/Shortlist/Tecsun PL-880.md",
-    "Survival/Radio/Радиодиапазоны/AM (MW) — средние волны.md",
-    "Survival/Radio/Радиодиапазоны/FM радио.md",
-    "Survival/Radio/Радиодиапазоны/Радиодиапазоны.md",
-    "Survival/Radio/Portable radio.md",
-    "Survival/Radio/Лицензия.md",
-    "Survival/Radio/Кадио каналалы в Кракове.md",
     "Untitled.base",
-    "AM / MW — средние волны.md",
     "Survival/Radio/Радиодиапазоны",
     "AM ",
     "Survival/Power",
     "_storge/Pasted image 20260511105433.png",
-    "_storge/().md",
     "_storge",
     "_storge/Pasted image 20260511031402.png",
-    "XHDATA D-808.md",
     "Survival/Radio/Shortlist",
-    "Survival/Radio",
-    "Survival",
     "Pasted image 20260505172013.png"
   ]
 }

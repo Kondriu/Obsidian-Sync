@@ -1,6 +1,6 @@
 Top Stock Photo Platforms
 
-- **[Adobe Stock](https://stock.adobe.com/)**: A premium service integrated with Creative Cloud, offering millions of high-quality photos, vectors, and templates.
+- **[Adobe Stock](https://stock.adobe.com/en)**: A premium service integrated with Creative Cloud, offering millions of high-quality photos, vectors, and templates.
 - **[Shutterstock](https://www.shutterstock.com/)**: One of the largest global libraries for stock photography, footage, and music.
 - **[Unsplash](https://unsplash.com/)**: A leading source for free, high-resolution artistic photos that do not require attribution for most uses.
 - **[Pexels](https://www.pexels.com/)**: Provides a vast collection of free stock photos and videos shared by talented creators worldwide.

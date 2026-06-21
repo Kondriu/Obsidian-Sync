@@ -1,6 +1,14 @@
 #radio 
 
+Citizens Band Radio
+
 Си-Би радио (CB, **Citizen's Band**) - это гражданский диапазон радиосвязи, доступный каждому без лицензии и регистрации радиостанций.
+
+---
+
+was created in 1945
+
+CB radios operate on 40 shared channels in the AM mode. The maximum power levels for this radio transmission is 4 Watts.
 
 
 ---
