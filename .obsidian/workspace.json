@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
+                "file": "PhotoStock's/Actual Photo Stocks.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ultra High Frequency (UHF) 70cm"
+              "title": "Actual Photo Stocks"
             }
           }
         ],
@@ -137,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
+                "file": "Phone/Android Bash.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Ultra High Frequency (UHF) 70cm"
+              "title": "Backlinks for Android Bash"
             }
           },
           {
@@ -228,6 +228,11 @@
   },
   "active": "eca5ba788c9ca4cf",
   "lastOpenFiles": [
+    "Phone/Android Bash.md",
+    "PhotoStock's/Actual Photo Stocks.md",
+    "Traiding/How to set stop-loss.md",
+    "Phone",
+    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
     "Survival/Radio/Радиодиапазоны/TETRA.md",
     "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
     "Survival/Radio/Sites about Radio.md",
@@ -235,7 +240,6 @@
     "Survival/Radio/Portable radio.md",
     "Survival/Radio/Радиодиапазоны/HAM.md",
     "Survival/Radio/International Radio.md",
-    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
     "Survival/Radio/Радиодиапазоны/Shortwave (SW,  HF) — короткие волны.md",
     "Survival/Radio/Радиодиапазоны/FM радио.md",
     "Survival/Radio/Радиодиапазоны/GMRS.md",
@@ -257,10 +261,7 @@
     "_storge/Pasted image 20260524020620.png",
     "Survival/Radio/Антены/AR-771.md",
     "Survival/Radio/Антены/Штатная антена Baofeng.md",
-    "Survival/Radio/Baofeng UV-5R/Store chanhel.md",
-    "Survival/Radio/Baofeng UV-5R/Baofeng UV-5R menu.md",
     "Survival/Radio/Baofeng UV-5R",
-    "Survival/Power/18650 vs AA Comparison Table.md",
     "Survival/Radio/Антены",
     "Untitled.base",
     "Survival/Radio/Радиодиапазоны",
@@ -269,7 +270,6 @@
     "_storge/Pasted image 20260511105433.png",
     "_storge",
     "_storge/Pasted image 20260511031402.png",
-    "Survival/Radio/Shortlist",
     "Pasted image 20260505172013.png"
   ]
 }
