@@ -4,67 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "8c0d70acc1228c7d",
+        "id": "2a8be72aa09d9656",
         "type": "tabs",
         "children": [
           {
-            "id": "83527cdd93be0e21",
+            "id": "25c85846b4c19425",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Survival/Radio/International Radio.md",
+                "file": "Survival/Radio/Antenas/Stock Baofeng antena.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "International Radio"
-            }
-          },
-          {
-            "id": "df625389f16bce70",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Survival/Radio/Радиодиапазоны/CB Radio.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CB Radio"
-            }
-          },
-          {
-            "id": "ff87b3d046040644",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Survival/Radio/Радиодиапазоны/HAM.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "HAM"
-            }
-          },
-          {
-            "id": "eca5ba788c9ca4cf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PhotoStock's/Actual Photo Stocks.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Actual Photo Stocks"
+              "title": "Stock Baofeng antena"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -121,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 487.5
   },
   "right": {
     "id": "f10d942bc65cdf12",
@@ -226,45 +183,46 @@
       "bases:Create new base": false
     }
   },
-  "active": "eca5ba788c9ca4cf",
+  "active": "25c85846b4c19425",
   "lastOpenFiles": [
-    "Phone/Android Bash.md",
-    "PhotoStock's/Actual Photo Stocks.md",
-    "Traiding/How to set stop-loss.md",
-    "Phone",
-    "Survival/Radio/Радиодиапазоны/Ultra High Frequency (UHF) 70cm.md",
-    "Survival/Radio/Радиодиапазоны/TETRA.md",
-    "Survival/Radio/Радиодиапазоны/Very High Frequency (VHF) 2m.md",
+    "Survival/Radio/Antenas/J-pole antena.md",
     "Survival/Radio/Sites about Radio.md",
-    "Survival/Radio/Кадио каналалы в Кракове.md",
+    "Survival/Radio/Radio channels in Krakow.md",
     "Survival/Radio/Portable radio.md",
-    "Survival/Radio/Радиодиапазоны/HAM.md",
     "Survival/Radio/International Radio.md",
-    "Survival/Radio/Радиодиапазоны/Shortwave (SW,  HF) — короткие волны.md",
-    "Survival/Radio/Радиодиапазоны/FM радио.md",
-    "Survival/Radio/Радиодиапазоны/GMRS.md",
-    "Survival/Radio/Радиодиапазоны/Радиодиапазоны.md",
-    "PhotoStock's/Stock Photo Platforms.md",
+    "Survival/Radio/Radio Ranges/CB radio.md",
+    "Survival/Radio/Radio Ranges/Ultra High Frequency (UHF).md",
+    "Survival/Radio/Radio Ranges/HAM.md",
+    "Survival/Radio/Radio Ranges/GMRS.md",
+    "Survival/Radio/Radio Ranges/Very High Frequency (VHF).md",
+    "03-MW-средние волны.md",
+    "Survival/Radio/Radio Ranges/01. Radio Ranges Main Topic.md",
+    "Ultra High Frequency (UHF) 70cm.md",
+    "Shortwave (SW,  HF) — короткие волны.md",
+    "Survival/Radio/Radio Ranges/02. Long Waves.md",
+    "Survival/Radio/Radio Ranges/03. Medium Waves (MW).md",
+    "Survival/Radio/Radio Ranges/04. Shortwave.md",
     "Survival/Radio/Радиодиапазоны/CB Radio.md",
-    "Survival/Radio/Радиодиапазоны/AM (MW) — средние волны.md",
-    "Survival/Power/Походная динамо-машина.md",
-    "Survival/Power/Таблица аккумуляторов.md",
-    "AI learnin/AI prompts/monobank api-docs  for vibe coding.md",
-    "AI learnin/Вайб-код.md",
+    "Survival/Radio/Radio Ranges/FM radio.md",
+    "Survival/Radio/Радиодиапазоны/FM radioо.md",
+    "Survival/Radio/Радиодиапазоны/02-Long Waves.md",
+    "Survival/Radio/Радиодиапазоны/02 Long Waves.md",
+    "Survival/Radio/Радиодиапазоны/03-MW-средние волны.md",
+    "Survival/Radio/Радиодиапазоны/01-RadioRangesMainTopic.md",
+    "Untitled.canvas",
+    "Survival/Radio/License.md",
+    "Survival/Radio/Радиодиапазоны/Радиодиапазоны.md",
+    "Phone",
     "AI learnin/AI prompts",
     "AI learnin",
-    "Survival/Radio/Антены/Бомж-Диполь.md",
     "_storge/Pasted image 20260527113941.png",
-    "Survival/Radio/Антены/J-антенна.md",
     "_storge/Pasted image 20260524020739.png",
     "Pasted image 20260524020708.png",
     "_storge/Pasted image 20260524020620.png",
-    "Survival/Radio/Антены/AR-771.md",
-    "Survival/Radio/Антены/Штатная антена Baofeng.md",
     "Survival/Radio/Baofeng UV-5R",
-    "Survival/Radio/Антены",
+    "Survival/Radio/Antenas",
     "Untitled.base",
-    "Survival/Radio/Радиодиапазоны",
+    "Survival/Radio/Radio Ranges",
     "AM ",
     "Survival/Power",
     "_storge/Pasted image 20260511105433.png",
