@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/Question_cards/4. What is a keyword - super in the Java?.md",
+                "file": "Java/Question_cards/8. What is Overloading.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4. What is a keyword - super in the Java?"
+              "title": "8. What is Overloading"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 487.5
+    "width": 446.71429443359375
   },
   "right": {
     "id": "f10d942bc65cdf12",
@@ -187,34 +187,34 @@
   },
   "active": "25c85846b4c19425",
   "lastOpenFiles": [
-    "Java/Question_cards/3. What is Method Overriding in Java.md",
+    "Java/Question_cards/7. Why Java is platform independent.md",
+    "Java/Question_cards/8. What is Overloading.md",
+    "Java/Question_cards/1. What is Static blocs in Java.md",
+    "Java/Question_cards/6. Difference in Abstract Class and Interface.md",
+    "Java/Question_cards/5. Difference in Overloading and Overriding of methods.md",
     "Java/Question_cards/4. What is a keyword - super in the Java?.md",
+    "Java/Install.md",
+    "Playwright/Cards/4. Waiters and stability/4.1.  Умные ассерты (Assertions).md",
+    "Playwright/Cards/3. Interactions with Elements/3.4.  Hover и динамические меню.md",
+    "Playwright/Cards/3. Interactions with Elements/3.3.  Чекбоксы, Радиокнопки и Селекты.md",
+    "Playwright/Cards/3. Interactions with Elements/3.2.  Клики с модификаторами (Ctrl, Shift).md",
+    "Playwright/Cards/3. Interactions with Elements/3.1. Ввод текста и клики.md",
+    "Playwright/Cards/2. Elements search (Locators)/2.3.  Динамические элементы и XPath.md",
+    "Playwright/Cards/2. Elements search (Locators)/2.1.  Стратегии поиска (Locators).md",
+    "Playwright/Cards/2. Elements search (Locators)/2.2.  Работа с IFrames («Матрёшка»).md",
+    "Playwright/Cards/1. Browser actions and navigation/1.4. Сохранение состояния (Storage State).md",
+    "Playwright/Cards/1. Browser actions and navigation/1.3. Эмуляция мобильных устройств.md",
+    "Playwright/Cards/1. Browser actions and navigation/1.2.  Контексты и изоляция сессий.md",
+    "Playwright/Cards/1. Browser actions and navigation/1.1.  Архитектура и базовая инициализация.md",
+    "Job-Search/Salary table.md",
+    "Job-Search/Cover Letter.md",
+    "Java/Question_cards/3. What is Method Overriding in Java.md",
     "Рецепты/Бананчелло (Banano).md",
     "Рецепты/Проверенный Паннетоне.md",
     "Рецепты/панеттоне.md",
     "Рецепты/Маринованная цветная капуста.md",
-    "Survival/Radio/Antenas/J-pole antena.md",
-    "Survival/Radio/Antenas/homeless dipole.md",
-    "Survival/Radio/Antenas/AR-771.md",
-    "Survival/Power/Acums.md",
-    "Survival/Power/A traveling dynamo.md",
-    "Survival/Power/18650 vs AA Comparison Table.md",
-    "PhotoStocks/Stock Photo Platforms.md",
-    "PhotoStocks/Software.md",
-    "PhotoStocks/Actual Photo Stocks.md",
-    "Phone/Android Bash.md",
-    "Java/Question_cards/2. How to call one constructor from another?.md",
-    "Java/Question_cards/1. What is Static blocs in Java.md",
-    "Job-Search/Salary table.md",
-    "Job-Search/SDET atx CV.md",
-    "Job-Search/Cover Letter.md",
-    "AI learnin/Vibe-coding.md",
-    "AI learnin/AI prompts/monobank api-docs  for vibe coding.md",
-    "Survival/Radio/Antenas/Stock Baofeng antena.md",
     "Java/Question_cards",
     "Java",
-    "Survival/Radio/Sites about Radio.md",
-    "Survival/Radio/Radio channels in Krakow.md",
     "Untitled.canvas",
     "Phone",
     "AI learnin/AI prompts",
