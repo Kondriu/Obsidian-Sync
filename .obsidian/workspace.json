@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/Question_cards/8. What is Overloading.md",
+                "file": "Java/Question_cards/41. Can the package statement be declared after the import statement in Java?.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "8. What is Overloading"
+              "title": "41. Can the package statement be declared after the import statement in Java?"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Phone/Android Bash.md",
+                "file": "Java/Question_cards/16. What is Encapsulation in Java?.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Android Bash"
+              "title": "Backlinks"
             }
           },
           {
@@ -187,32 +187,32 @@
   },
   "active": "25c85846b4c19425",
   "lastOpenFiles": [
-    "Java/Question_cards/7. Why Java is platform independent.md",
-    "Java/Question_cards/8. What is Overloading.md",
-    "Java/Question_cards/1. What is Static blocs in Java.md",
-    "Java/Question_cards/6. Difference in Abstract Class and Interface.md",
+    "Java/Question_cards/40. How many package operators is allowed?.md",
+    "Java/Question_cards/41. Can the package statement be declared after the import statement in Java?.md",
+    "Java/Question_cards/39.  What is  a packages in Java.md",
+    "Java/Question_cards/38. Which access modifiers avalible for class?.md",
+    "Java/Question_cards/37. Can we have several classes in one file?.md",
+    "Java/Question_cards/36. What is null in Java?.md",
+    "Java/Question_cards/35. What is instanceof operator in Java?.md",
+    "Java/Question_cards/23. Difference in Char and String in Java..md",
+    "Java/Question_cards/24. Whait is constants in Java?.md",
+    "Java/Question_cards/25. What is difference in perators '>>' and '>>>'?.md",
+    "Java/Question_cards/34. What is a differense in relationships 'is A' and 'has A' in Java?.md",
+    "Java/Question_cards/33. What is 'has A' relationship in Java.md",
+    "Java/Question_cards/32. What is 'is A'  relationship in Java?.md",
     "Java/Question_cards/5. Difference in Overloading and Overriding of methods.md",
-    "Java/Question_cards/4. What is a keyword - super in the Java?.md",
-    "Java/Install.md",
-    "Playwright/Cards/4. Waiters and stability/4.1.  Умные ассерты (Assertions).md",
-    "Playwright/Cards/3. Interactions with Elements/3.4.  Hover и динамические меню.md",
-    "Playwright/Cards/3. Interactions with Elements/3.3.  Чекбоксы, Радиокнопки и Селекты.md",
-    "Playwright/Cards/3. Interactions with Elements/3.2.  Клики с модификаторами (Ctrl, Shift).md",
-    "Playwright/Cards/3. Interactions with Elements/3.1. Ввод текста и клики.md",
-    "Playwright/Cards/2. Elements search (Locators)/2.3.  Динамические элементы и XPath.md",
-    "Playwright/Cards/2. Elements search (Locators)/2.1.  Стратегии поиска (Locators).md",
-    "Playwright/Cards/2. Elements search (Locators)/2.2.  Работа с IFrames («Матрёшка»).md",
-    "Playwright/Cards/1. Browser actions and navigation/1.4. Сохранение состояния (Storage State).md",
-    "Playwright/Cards/1. Browser actions and navigation/1.3. Эмуляция мобильных устройств.md",
-    "Playwright/Cards/1. Browser actions and navigation/1.2.  Контексты и изоляция сессий.md",
-    "Playwright/Cards/1. Browser actions and navigation/1.1.  Архитектура и базовая инициализация.md",
-    "Job-Search/Salary table.md",
-    "Job-Search/Cover Letter.md",
-    "Java/Question_cards/3. What is Method Overriding in Java.md",
-    "Рецепты/Бананчелло (Banano).md",
-    "Рецепты/Проверенный Паннетоне.md",
-    "Рецепты/панеттоне.md",
-    "Рецепты/Маринованная цветная капуста.md",
+    "Java/Question_cards/30.  Explain naming convention for constants.md",
+    "Java/Question_cards/29.  Explain naming convention for Variables.md",
+    "Java/Question_cards/28. Explain naming convention for methods.md",
+    "Java/Question_cards/27. Explain naming convention for Interface.md",
+    "Java/Question_cards/26. Explain naming convention for Class.md",
+    "Java/Question_cards/16. What is Encapsulation in Java?.md",
+    "Java/Question_cards/20. Difference  in method length() and length in Java.md",
+    "Java/Question_cards/22. What is Unicode?.md",
+    "Java/Question_cards/17.  Why method main() is public, static and void?.md",
+    "Java/Question_cards/21. What is ASCII code?.md",
+    "Java/Question_cards/19. What is a coustructor in Java?.md",
+    "Java/Question_cards/18. Tell about method main()?.md",
     "Java/Question_cards",
     "Java",
     "Untitled.canvas",
