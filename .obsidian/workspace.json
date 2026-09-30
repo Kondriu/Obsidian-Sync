@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/Question_cards/41. Can the package statement be declared after the import statement in Java?.md",
+                "file": "Java/Question_cards/1. What is Static blocs in Java.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "41. Can the package statement be declared after the import statement in Java?"
+              "title": "1. What is Static blocs in Java"
             }
           }
         ]
@@ -187,8 +187,9 @@
   },
   "active": "25c85846b4c19425",
   "lastOpenFiles": [
-    "Java/Question_cards/40. How many package operators is allowed?.md",
+    "Java/Question_cards/42.  What are identifiers in Java?.md",
     "Java/Question_cards/41. Can the package statement be declared after the import statement in Java?.md",
+    "Java/Question_cards/40. How many package operators is allowed?.md",
     "Java/Question_cards/39.  What is  a packages in Java.md",
     "Java/Question_cards/38. Which access modifiers avalible for class?.md",
     "Java/Question_cards/37. Can we have several classes in one file?.md",
@@ -212,7 +213,6 @@
     "Java/Question_cards/17.  Why method main() is public, static and void?.md",
     "Java/Question_cards/21. What is ASCII code?.md",
     "Java/Question_cards/19. What is a coustructor in Java?.md",
-    "Java/Question_cards/18. Tell about method main()?.md",
     "Java/Question_cards",
     "Java",
     "Untitled.canvas",
