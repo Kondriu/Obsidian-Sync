@@ -1,1 +1,4 @@
-{}
+{
+  "showRibbon": true,
+  "baseFontSizeAction": true
+}

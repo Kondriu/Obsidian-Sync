@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "2a8be72aa09d9656",
+        "id": "cedef9dad38f63eb",
         "type": "tabs",
         "children": [
           {
-            "id": "25c85846b4c19425",
+            "id": "32825e5675bdbf03",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/Java interview question cards/01-50/50. What is an abstract method in Java?.md",
+                "file": "Java/Java interview question cards/51-100/51. What is Exeptions in Java?.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "50. What is an abstract method in Java?"
+              "title": "51. What is Exeptions in Java?"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 446.71429443359375
+    "width": 463.653564453125
   },
   "right": {
     "id": "f10d942bc65cdf12",
@@ -185,50 +185,51 @@
       "bases:Create new base": false
     }
   },
-  "active": "25c85846b4c19425",
+  "active": "eb414d9af9bd4e35",
   "lastOpenFiles": [
-    "Java/Java interview question cards/01-50/49.  Explain abstract classes in Java.md",
-    "Java/Java interview question cards/01-50/50. What is an abstract method in Java?.md",
-    "Java/Java interview question cards/01-50/48. What is final in Java?.md",
-    "Java/Java interview question cards/01-50/47. Which access modifiers can be used for a variables  in Java?.md",
-    "Java/Java interview question cards/01-50/46. Which access modifiers can be used for a methods  in Java?.md",
-    "Java/Java interview question cards/01-50/44. What is difference in access modifiers.md",
-    "Java/Java interview question cards/01-50/45. Which access modifiers can be used for a class in Java?.md",
-    "Java/Java interview question cards/01-50/43. What is access modifyers in Java?.md",
-    "Java/Java interview question cards/01-50/01. What is Static blocs in Java.md",
+    "Java/Java interview question cards/51-100/100. What are synchronized methods?.md",
+    "Java/Java interview question cards/51-100/99. How many ways can we implement synchronization in Java?.md",
+    "Java/Java interview question cards/51-100/98. What is locking, or what is the purpose of locks in Java?.md",
+    "Java/Java interview question cards/51-100/97. Can we overload the run() method in Java?.md",
+    "Java/Java interview question cards/51-100/96. What will happen if we don't override the run() method?.md",
+    "Java/Java interview question cards/51-100/95. Can we restart a thread that has already been started in Java?.md",
+    "Java/Java interview question cards/51-100/94. Can one thread block another?.md",
+    "Java/Java interview question cards/51-100/93. Can we restart a dead thread in Java?.md",
+    "Java/Java interview question cards/51-100/92. Explain the thread lifecycle..md",
+    "Java/Java interview question cards/51-100/91. Explain the importance of the thread scheduler in Java..md",
+    "Java/Java interview question cards/51-100/90. Which approach to creating a threads is best?.md",
+    "Java/Java interview question cards/51-100/89. What are the ways to create threads in Java?.md",
+    "Java/Java interview question cards/51-100/88. Explain the main thread in Java..md",
+    "Java/Java interview question cards/51-100/87. List the Java APIs that support threads..md",
+    "Java/Java interview question cards/51-100/86. What are the advantages of multithreaded programming?.md",
+    "Java/Java interview question cards/51-100/85. What types of multitasking exist?.md",
+    "Java/Java interview question cards/51-100/84. What is multitasking in Java?.md",
+    "Java/Java interview question cards/51-100/83. What is the difference between a process and a thread?.md",
+    "Java/Java interview question cards/51-100/82. What is a thread in Java?.md",
+    "Java/Java interview question cards/51-100/81. What is a process?.md",
+    "Java/Java interview question cards/51-100/80. Explain when a NoClassDefFoundError exception occurs..md",
+    "Java/Java interview question cards/51-100/79. Could you explain when a ClassNotFoundException occurs?.md",
+    "Java/Java interview question cards/51-100/78. Explain the importance of the Throwable class and its methods..md",
+    "Java/Java interview question cards/51-100/77. Can we use nested try statements in Java?.md",
+    "Java/Java interview question cards/51-100/76. Can we rethrow the same exception from a catch handler?.md",
+    "Java/Java interview question cards/51-100/75. How do you create user-defined exceptions in Java?.md",
+    "Survival/Radio/Triks",
+    "_INBOX",
+    "docs",
+    "Work_apps",
     "Java/Java interview question cards/51-100",
     "Java/Java interview question cards/01-50",
-    "Java/Java interview question cards/Untitled.md",
-    "Java/Java interview question cards/01-50/42.  What are identifiers in Java?.md",
-    "Linux/Main Bash commands.md",
-    "Job-Search/Salary table.md",
     "Linux",
-    "Java/Java interview question cards/01-50/10. What is JIT compiler in Java?.md",
-    "Java/Java interview question cards/01-50/09. Difference in C++ and Java.md",
-    "Java/Java interview question cards/01-50/08. What is Overloading?.md",
-    "Java/Java interview question cards/01-50/07. Why Java is platform independent?.md",
-    "Java/Java interview question cards/01-50/06. Difference in Abstract Class and Interface.md",
-    "Java/Java interview question cards/01-50/05. Difference in Overloading and Overriding of methods.md",
-    "Java/Java interview question cards/01-50/04. What is a keyword - super in the Java?.md",
-    "Java/Java interview question cards/01-50/03. What is Method Overriding in Java.md",
-    "Java/Java interview question cards/01-50/02. How to call one constructor from another?.md",
-    "Java/Java interview question cards/01-50/41. Can the package statement be declared after the import statement in Java?.md",
-    "Java/Java interview question cards/01-50/40. How many package operators is allowed?.md",
-    "Java/Java interview question cards/01-50/39.  What is  a packages in Java.md",
     "Java/Java interview question cards",
     "Java",
     "Untitled.canvas",
     "Phone",
-    "AI learnin/AI prompts",
-    "AI learnin",
-    "_storge/Pasted image 20260527113941.png",
-    "_storge/Pasted image 20260524020739.png",
+    "_storage/Pasted image 20260527113941.png",
+    "_storage/Pasted image 20260524020739.png",
     "Pasted image 20260524020708.png",
     "_storge/Pasted image 20260524020620.png",
-    "Survival/Radio/Baofeng UV-5R",
-    "Survival/Radio/Antenas",
-    "_storge/Pasted image 20260511105433.png",
-    "_storge/Pasted image 20260511031402.png",
+    "_storage/Pasted image 20260511105433.png",
+    "_storage/Pasted image 20260511031402.png",
     "Pasted image 20260505172013.png"
   ]
 }

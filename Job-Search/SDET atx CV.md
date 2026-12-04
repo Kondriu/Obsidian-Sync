@@ -33,6 +33,8 @@ Cucumber
 JUnit
 TestNG
 NUnit
+Reqnroll
+
 
 API and Databases
 REST API Testing
@@ -71,6 +73,19 @@ Microservices Architecture
 
 PROFESSIONAL EXPERIENCE
 
+Aristocrat
+Test Automation Engineer
+June 2026 – September 2026
+
+Integration with payment processing service
+
+Technologies: C#, Reqnroll, Specflow, SQL, RestClient, Azure DevOps
+
+Responsibilities:
+Automated testing of fintech applications using C#
+API automation testing
+Stabilization of flaky automated tests
+Validation of backend data using SQL
 
 Endava
 Test Automation Engineer

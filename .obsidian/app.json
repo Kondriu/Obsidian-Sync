@@ -2,5 +2,9 @@
   "promptDelete": false,
   "alwaysUpdateLinks": true,
   "showInlineTitle": true,
-  "spellcheck": true
+  "spellcheck": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "_storage",
+  "showLineNumber": false,
+  "readableLineLength": false
 }
