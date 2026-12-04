@@ -1,7 +1,7 @@
 {
   "promptDelete": false,
   "alwaysUpdateLinks": true,
-  "showInlineTitle": true,
+  "showInlineTitle": false,
   "spellcheck": true,
   "newFileLocation": "folder",
   "newFileFolderPath": "_storage",
