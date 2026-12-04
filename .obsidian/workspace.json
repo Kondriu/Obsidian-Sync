@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java/Java interview question cards/100-200/100. What are synchronized methods?.md",
+                "file": "Java/Java interview question cards/100-200/100.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "100. What are synchronized methods?"
+              "title": "100"
             }
           }
         ]
@@ -185,7 +185,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "32825e5675bdbf03",
+  "active": "eb414d9af9bd4e35",
   "lastOpenFiles": [
     "Java/Java interview question cards/01-99/99.md",
     "Java/Java interview question cards/01-99/98.md",
