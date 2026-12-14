@@ -1,4 +1,5 @@
 {
   "showRibbon": true,
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "cssTheme": "Dracula Official"
 }
