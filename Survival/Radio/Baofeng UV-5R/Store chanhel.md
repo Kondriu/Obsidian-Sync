@@ -1,3 +1,8 @@
+---
+tags:
+  - radio
+  - baofeng
+---
 
 Store RX frequency  
 

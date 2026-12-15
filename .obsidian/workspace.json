@@ -4,36 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9c234e95fc2cf89b",
+        "id": "d5cb5a5c40ea1f98",
         "type": "tabs",
         "children": [
           {
-            "id": "1d7abdaba3f5779b",
+            "id": "4b5c8dcefc9e6094",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/Java interview question cards/NB-LM/java/basics/01.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "01"
-            }
-          },
-          {
-            "id": "1426e5d0584bd740",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Java/Java interview question cards/100-200/177.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "177"
+              "title": "New tab"
             }
           }
         ]
@@ -70,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:setup",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -94,7 +75,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -114,7 +96,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Java/Java interview question cards/100-200/121-140/122.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +114,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Java/Java interview question cards/100-200/121-140/122.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -186,7 +166,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -204,36 +184,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "1d7abdaba3f5779b",
+  "active": "4b5c8dcefc9e6094",
   "lastOpenFiles": [
-    "Java/Java interview question cards/201-300/240.md",
-    "Java/Java interview question cards/201-300/239.md",
-    "Java/Java interview question cards/201-300/238.md",
-    "Java/Java interview question cards/201-300/237.md",
-    "Java/Java interview question cards/201-300/236.md",
-    "Java/Java interview question cards/201-300/235.md",
-    "Java/Java interview question cards/201-300/234.md",
-    "Java/Java interview question cards/201-300/233.md",
-    "Java/Java interview question cards/201-300/232.md",
-    "Java/Java interview question cards/201-300/231.md",
-    "Java/Java interview question cards/201-300/230.md",
-    "Java/Java interview question cards/201-300/229.md",
-    "Java/Java interview question cards/201-300/228.md",
-    "Java/Java interview question cards/201-300/227.md",
-    "Java/Java interview question cards/201-300/226.md",
-    "Java/Java interview question cards/201-300/225.md",
-    "Java/Java interview question cards/201-300/224.md",
-    "Java/Java interview question cards/201-300/223.md",
-    "Java/Java interview question cards/201-300/222.md",
-    "Java/Java interview question cards/201-300/221.md",
-    "Java/Java interview question cards/201-300/220.md",
-    "Java/Java interview question cards/201-300/219.md",
-    "Java/Java interview question cards/201-300/218.md",
-    "Java/Java interview question cards/201-300/217.md",
-    "Java/Java interview question cards/201-300/216.md",
-    "Java/Java interview question cards/201-300/215.md",
-    "Java/Java interview question cards/001-099",
+    "Java/Java interview question cards/001-099/48.md",
+    "Playwright/Learning Playwright + Java.md",
+    "Playwright/Cards/5. Advanced tools and debugging/5.5.1. Пример BaseTest.md",
+    "Survival/Radio/Sites about Radio.md",
+    "Survival/Radio/Radio channels in Krakow.md",
+    "Survival/Radio/Portable radio.md",
+    "Survival/Radio/License.md",
+    "Survival/Radio/International Radio.md",
+    "Survival/Radio/Triks/Recieve SSTV from ISS.md",
+    "Survival/Radio/Shortlist/XHDATA D808.md",
+    "Survival/Radio/Shortlist/Tecsun PL-880.md",
+    "Survival/Radio/Shortlist/Tecsun PL-330.md",
+    "Survival/Radio/Radio Ranges/Very High Frequency (VHF).md",
+    "Survival/Radio/Radio Ranges/Ultra High Frequency (UHF).md",
+    "Survival/Radio/Radio Ranges/TETRA.md",
+    "Survival/Radio/Radio Ranges/HAM.md",
+    "Survival/Radio/Radio Ranges/GMRS.md",
+    "Survival/Radio/Radio Ranges/FM radio.md",
+    "Survival/Radio/Radio Ranges/CB radio.md",
+    "Survival/Radio/Radio Ranges/04. Shortwave.md",
+    "Survival/Radio/Radio Ranges/03. Medium Waves (MW).md",
+    "Survival/Radio/Radio Ranges/02. Long Waves.md",
+    "Survival/Radio/Radio Ranges/01. Radio Ranges Main Topic.md",
+    "Survival/Radio/Baofeng UV-5R/Unlock airband.md",
+    "Survival/Radio/Baofeng UV-5R/Store chanhel.md",
+    "Survival/Radio/Baofeng UV-5R/Baofeng UV-5R menu.md",
+    "Java/Untitled.base",
     "_storage/Untitled.base",
+    "Java/Java interview question cards/001-099",
     "Java/Java interview question cards/NB-LM/java/basics/Untitled",
     "Java/Java interview question cards/NB-LM/java/basics/Untitled.canvas",
     "Java/Java interview question cards/NB-LM/java/collections",
@@ -242,7 +223,6 @@
     "Java/Java interview question cards/NB-LM/java",
     "Java/Java interview question cards/NB-LM/java/threads",
     "Java/Java interview question cards/NB-LM/java/exceptions",
-    "Java/Java interview question cards/NB-LM/java/oop",
     "Pasted image 20261212151044.png",
     "Pasted image 20261212000250.png",
     "Pasted image 20261212000239.png",

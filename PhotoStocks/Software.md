@@ -1,3 +1,7 @@
+---
+tags:
+  - photostock
+---
 
 
 Для быстрого просмотра фото рекомендуют софтину  - **Faststone image viewer**. 

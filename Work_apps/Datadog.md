@@ -1,3 +1,10 @@
+---
+tags:
+  - datadog
+  - application
+  - monitoring
+---
+
 # Datadog
 
 #datadog 

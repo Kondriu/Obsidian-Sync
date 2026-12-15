@@ -1,6 +1,10 @@
+---
+tags:
+  - radio
+  - UHF
+---
 # Ultra High Frequency (UHF) 70 cm
 
-#radio #UHF 
 
 300 MHz to 3 GHz
 

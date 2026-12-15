@@ -1,3 +1,9 @@
+---
+tags:
+  - radio
+  - baofeng
+---
+
 Quick Reference Menu Table
 
 | Menu   | Name       | Description & Common Settings                                                               |

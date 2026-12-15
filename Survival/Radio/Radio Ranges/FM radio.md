@@ -1,4 +1,8 @@
-#radio #FM
+---
+tags:
+  - radio
+  - FM
+---
 
 - **87.6 FM** — Radio Kraków (региональное)
 - **88.0 FM** — PR 1 Jedynka

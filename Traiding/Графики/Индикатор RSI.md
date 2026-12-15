@@ -1,3 +1,9 @@
+---
+tags:
+  - trading
+  - chart
+  - RSI
+---
 
 ### **RSI (Relative Strength Index)**
 

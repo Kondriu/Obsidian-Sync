@@ -1,3 +1,8 @@
+---
+tags:
+  - radio
+  - GMRS
+---
 
 General Mobile Radio Service 
  

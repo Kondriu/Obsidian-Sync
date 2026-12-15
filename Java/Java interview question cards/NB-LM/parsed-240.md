@@ -2,7 +2,6 @@
 tags:
   - flashcards
   - java
-  - java-core
   - interview
   - obsidian
   - backend

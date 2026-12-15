@@ -1,3 +1,8 @@
+---
+tags:
+  - linux
+  - bash
+---
 
 ### 1. source
 

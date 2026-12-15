@@ -1,3 +1,8 @@
+---
+tags:
+  - photostock
+---
+
 Top Stock Photo Platforms
 
 - **[Adobe Stock](https://stock.adobe.com/en)**: A premium service integrated with Creative Cloud, offering millions of high-quality photos, vectors, and templates.

@@ -1,3 +1,8 @@
+---
+tags:
+  - trading
+  - chart
+---
 
  **VWAP (Volume Weighted Average Price)**
 

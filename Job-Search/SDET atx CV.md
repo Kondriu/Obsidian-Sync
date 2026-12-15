@@ -1,3 +1,7 @@
+---
+tags:
+  - CV
+---
 
 DMYTRO KONDRIUKOV
 Test Automation Engineer | Automation QA

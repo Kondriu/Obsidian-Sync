@@ -1,3 +1,8 @@
+---
+tags:
+  - radio
+  - HAM
+---
 
 - Ham radio is also known as amateur radio.
 - According to the FCC, Ham radio is for qualified people of any age who are interested in radio use with a personal interest, without financial or business use.

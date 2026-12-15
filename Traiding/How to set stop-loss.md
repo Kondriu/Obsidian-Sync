@@ -1,3 +1,8 @@
+---
+tags:
+  - trading
+  - stop-loss
+---
 
 Зависит от платформы (Binance, Bybit, TradingView + брокер), но обычно:
 

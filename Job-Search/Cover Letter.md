@@ -1,3 +1,7 @@
+---
+tags:
+  - CV
+---
 
 Dear Hiring Manager,
 

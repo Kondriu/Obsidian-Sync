@@ -1,10 +1,16 @@
-
 ---
-#vibe-coding #api-doc #monobank
+tags:
+  - vibe-coding
+  - api-doc
+  - monobank
+---
+---
 
 https://monobank.ua/api-docs/acquiring/dev/ai-tools/docs--ai-prompts#prompt-beginner-webhooks
 
 ---
+
+
 
 ### Важливо знати перед тим, як почати:
 

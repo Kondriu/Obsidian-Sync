@@ -1,4 +1,10 @@
-#radio 
+---
+tags:
+  - radio
+  - CB-radio
+  - Citizens_Band_Radio
+---
+
 
 Citizens Band Radio
 

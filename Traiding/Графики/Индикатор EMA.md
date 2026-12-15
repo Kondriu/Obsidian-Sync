@@ -1,3 +1,9 @@
+---
+tags:
+  - trading
+  - EMA
+  - chart
+---
 
 ### **EMA (Exponential Moving Average)**
 

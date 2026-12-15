@@ -1,4 +1,8 @@
-#radio 
+---
+tags:
+  - radio
+
+---
 
 Для получения DMR ID: 
 https://radioid.net/account/register

@@ -1,3 +1,9 @@
+---
+tags:
+  - radio
+  - ISS
+  - SSTV
+---
 
 # Прием SSTV с МКС
 
